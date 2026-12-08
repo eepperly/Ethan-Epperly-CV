@@ -14,7 +14,7 @@ This repository contains my CV (`cv.tex`) and it contains a BibTeX file for all 
 
 ## Selected Publications
 
-1. **E. N. W. Epperly**, D. Kressner, & Y. Nakatsukasa (2027). Randomized Algorithms in Numerical Linear Algebra for Scientific Computing. Acta Numerica, to appear. Invited survey paper.
+1. **E. N. W. Epperly**, D. Kressner, & Y. Nakatsukasa (2027). Randomized Algorithms in Numerical Linear Algebra for Scientific Computing. Acta Numerica, to appear. Invited survey paper. ([preprint](https://arxiv.org/abs/2610.38157))
 2. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](http://arxiv.org/abs/2606.15350v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2606.15350v1))
 3. Y. Chen, **E. N. Epperly**, J. A. Tropp, & R. J. Webber (2025). [Randomly Pivoted Cholesky: Practical Approximation of a Kernel Matrix with Few Entry Evaluations](https://doi.org/10.1002/cpa.22234). Communications on Pure and Applied Mathematics 78, 995–1041. ([preprint](https://arxiv.org/abs/2207.06503))
 4. **E. N. Epperly**, L. Lin, & Y. Nakatsukasa (2022). [A Theory of Quantum Subspace Diagonalization](https://doi.org/10.1137/21M145954X). SIAM Journal on Matrix Analysis and Applications 43, 1263–1290. ***SIAM student paper award, SIGEST award. To be republished in SIAM Review.*** ([preprint](https://arxiv.org/abs/2110.07492))
@@ -25,7 +25,7 @@ This repository contains my CV (`cv.tex`) and it contains a BibTeX file for all 
 
 1. R. Bhattacharjee, **E. N. Epperly**, C. Musco, & A. Tian (2027). Fast Length-Squared Sampling for Positive-Semidefinite Matrices. Proceedings of the 2027 Symposium on Simplicity in Algorithms (SOSA), to appear. ([preprint](https://arxiv.org/abs/2608.12503))
 2. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2027). Faster Linear Algebra Algorithms with Structured Random Matrices. Foundations of Computational Mathematics, accepted. ([preprint](https://arxiv.org/abs/2508.21189))
-3. **E. N. W. Epperly**, D. Kressner, & Y. Nakatsukasa (2027). Randomized Algorithms in Numerical Linear Algebra for Scientific Computing. Acta Numerica, to appear. Invited survey paper.
+3. **E. N. W. Epperly**, D. Kressner, & Y. Nakatsukasa (2027). Randomized Algorithms in Numerical Linear Algebra for Scientific Computing. Acta Numerica, to appear. Invited survey paper. ([preprint](https://arxiv.org/abs/2610.38157))
 4. **E. N. W. Epperly**, L. Lin, & Y. Nakatsukasa (2027). Quantum Subspace Diagonalization and Matrix Perturbation Theory. SIAM Review. SIGEST republication of *A Theory of Quantum Subspace Diagonalization* (SIMAX `22). ([preprint](https://arxiv.org/abs/2110.07492))
 5. T. Chen, **E. N. Epperly**, R. A. Meyer, C. Musco, & A. Rao (2026). [Does block size matter in randomized block Krylov low-rank approximation?](https://doi.org/10.1137/1.9781611978971.42). Proceedings of the Thirty-Seventh Annual ACM-SIAM Symposium on Discrete Algorithms, 1026–1046. ([preprint](https://arxiv.org/abs/2508.06486))
 6. C. Camaño, **E. N. Epperly**, & J. A. Tropp (2026). [Successive Randomized Compression: A Randomized Algorithm for the Compressed MPO-MPS Product](https://doi.org/10.22331/q-2026-03-10-2022). Quantum 10, 2022. ([preprint](https://arxiv.org/abs/2504.06475))
@@ -53,15 +53,16 @@ This repository contains my CV (`cv.tex`) and it contains a BibTeX file for all 
 
 ### Under review
 
-28. **E. N. Epperly** & R. J. Webber (2026). [Sharp Analysis of Sketched Least Squares and Randomized Low-Rank Approximation](http://arxiv.org/abs/2605.19096v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2605.19096v1))
-29. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](http://arxiv.org/abs/2606.15350v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2606.15350v1))
+28. C. Chen, **E. N. W. Epperly**, M. W. Mahoney, R. A. Meyer, & J. Urschel (2026). [A new angle on matrix-vector complexity](https://arxiv.org/abs/2611.31955). arXiv preprint. ([preprint](https://arxiv.org/abs/2611.31955))
+29. **E. N. Epperly** & R. J. Webber (2026). [Sharp Analysis of Sketched Least Squares and Randomized Low-Rank Approximation](https://arxiv.org/abs/2605.19096). arXiv preprint. ([preprint](https://arxiv.org/abs/2605.19096))
+30. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](http://arxiv.org/abs/2606.15350v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2606.15350v1))
 
 ### Reports and other
 
-30. N. Amsel, Y. Baumann, P. Beckman, P. Bürgisser, C. Camaño, T. Chen, E. Chow, A. Damle, M. Derezinski, M. Embree, **E. N. Epperly**, R. Falgout, M. Fornace, A. Greenbaum, C. Greif, D. Halikias, Z. Huang, E. Jarlebring, Y. Koutis, D. Kressner, R. Kyng, J. Liesen, J. Lok, R. A. Meyer, Y. Nakatsukasa, K. Pearce, R. Peng, D. Persson, E. Rebrova, R. Schneider, R. Shah, E. Solomonik, N. Srivastava, A. Townsend, R. J. Webber, & J. Williams (2026). [Linear Systems and Eigenvalue Problems: Open Questions from a Simons Workshop](http://arxiv.org/abs/2602.05394v2). arXiv preprint. ([preprint](http://arxiv.org/abs/2602.05394v2))
-31. **E. N. W. Epperly** (2026). [A New Analysis of the Randomly Pivoted Cholesky Algorithm](http://arxiv.org/abs/2608.20633v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2608.20633v1))
-32. **E. N. Epperly** (2025). [Make the Most of What You Have: Resource-efficient Randomized Algorithms for Matrix Computations](https://doi.org/10.7907/pef3-mg80). PhD dissertation, California Institute of Technology.
-33. **E. N. Epperly**, A. T. Barker, & R. D. Falgout (2020). [Smoothers for Matrix-Free Algebraic Multigrid Preconditioning of High-Order Finite Elements](https://doi.org/10.2172/1660522). Technical report LLNL-TR-814531, Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States).
-34. S. Chandrasekaran, **E. N. Epperly**, & N. Govindarajan (2019). [Graph-Induced Rank Structures and Their Representations](http://arxiv.org/abs/1911.05858v3). arXiv preprint. ([preprint](http://arxiv.org/abs/1911.05858v3))
-35. D. K. Ward, X. Zhou, R. A. Karnesky, R. Kolasinski, M. E. Foster, K. Thurmer, P. Chao, **E. N. Epperly**, J. A. Zimmerman, B. M. Wong, & R. B. Sills (2015). [Understanding H Isotope Adsorption and Absorption of Al-alloys Using Modeling and Experiments (LDRD: \#165724)](https://doi.org/10.2172/1222665). Technical report SAND-2015-8388, Sandia National Lab. (SNL-CA), Livermore, CA (United States).
+31. N. Amsel, Y. Baumann, P. Beckman, P. Bürgisser, C. Camaño, T. Chen, E. Chow, A. Damle, M. Derezinski, M. Embree, **E. N. Epperly**, R. Falgout, M. Fornace, A. Greenbaum, C. Greif, D. Halikias, Z. Huang, E. Jarlebring, Y. Koutis, D. Kressner, R. Kyng, J. Liesen, J. Lok, R. A. Meyer, Y. Nakatsukasa, K. Pearce, R. Peng, D. Persson, E. Rebrova, R. Schneider, R. Shah, E. Solomonik, N. Srivastava, A. Townsend, R. J. Webber, & J. Williams (2026). [Linear Systems and Eigenvalue Problems: Open Questions from a Simons Workshop](http://arxiv.org/abs/2602.05394v2). arXiv preprint. ([preprint](http://arxiv.org/abs/2602.05394v2))
+32. **E. N. W. Epperly** (2026). [A New Analysis of the Randomly Pivoted Cholesky Algorithm](http://arxiv.org/abs/2608.20633v1). arXiv preprint. ([preprint](http://arxiv.org/abs/2608.20633v1))
+33. **E. N. Epperly** (2025). [Make the Most of What You Have: Resource-efficient Randomized Algorithms for Matrix Computations](https://doi.org/10.7907/pef3-mg80). PhD dissertation, California Institute of Technology.
+34. **E. N. Epperly**, A. T. Barker, & R. D. Falgout (2020). [Smoothers for Matrix-Free Algebraic Multigrid Preconditioning of High-Order Finite Elements](https://doi.org/10.2172/1660522). Technical report LLNL-TR-814531, Lawrence Livermore National Lab. (LLNL), Livermore, CA (United States).
+35. S. Chandrasekaran, **E. N. Epperly**, & N. Govindarajan (2019). [Graph-Induced Rank Structures and Their Representations](http://arxiv.org/abs/1911.05858v3). arXiv preprint. ([preprint](http://arxiv.org/abs/1911.05858v3))
+36. D. K. Ward, X. Zhou, R. A. Karnesky, R. Kolasinski, M. E. Foster, K. Thurmer, P. Chao, **E. N. Epperly**, J. A. Zimmerman, B. M. Wong, & R. B. Sills (2015). [Understanding H Isotope Adsorption and Absorption of Al-alloys Using Modeling and Experiments (LDRD: \#165724)](https://doi.org/10.2172/1222665). Technical report SAND-2015-8388, Sandia National Lab. (SNL-CA), Livermore, CA (United States).
 
