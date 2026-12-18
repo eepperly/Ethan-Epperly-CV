@@ -27,6 +27,7 @@
 - Run `./build.sh` with the sandbox disabled. It regenerates the publication files and README, then builds with xelatex.
 - `make_cvpubs.py` and `readme/` are gitignored and exist only locally. Cloud checkouts won't have them.
 - The build stops on a FontAwesome error and drops the contact-line icons. To fix that, run `xelatex cv.tex` twice more with `TEXINPUTS` pointing at a copy of `fontawesome.sty` whose `\newfontfamily{\FA}` line has `[Extension=.otf]`. The error "Command \FA already defined" afterwards is harmless.
+- `./build.sh pubs` builds `pubs.pdf`, a PDF containing only the publication list. `pubs.tex` and `cv.tex` share `cv/preamble.tex` (layout, fonts, name and contact info) and both read `cv/publications.tex`. The same FontAwesome workaround applies; run it on `pubs.tex` too.
 - Check that the PDF is 6 pages, still has FontAwesome, and shows the changes.
 - On merge conflicts in `cv.pdf`, `README.md` or `cv/publications.tex`, rebuild instead of merging by hand. Check that the submission statuses survived.
 

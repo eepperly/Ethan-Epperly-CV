@@ -7,6 +7,7 @@ cvpubs.txt
 *.json
 *.DS_Store
 auto
+<<<<<<< HEAD
 \#*\#
 .Rhistory
 cv.aux
@@ -17,3 +18,9 @@ epperly_ethan_rename_keys.sh
 global.bib
 missfont.log
 readme/
+=======
+pubs.aux
+pubs.log
+pubs.out
+pubs.pdf
+>>>>>>> main
