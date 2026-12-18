@@ -1,0 +1,42 @@
+%!TEX encoding = UTF-8 Unicode
+% LaTeX Template for CV/Resume
+%
+% This template has been downloaded and modified from:
+% https://github.com/posquit0/Awesome-CV
+%
+% Original Author:
+% Claud D. Park <posquit0.bj@gmail.com>
+% http://www.posquit0.com
+%
+% Modified (March 2019) by:
+% Jessica A. Rick <jrick@uwyo.edu>
+% http://www.jessicarick.com
+% 
+%
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+% A4 paper size by default, use 'letterpaper' for US letter
+\documentclass[11pt, letterpaper]{academic-cv}
+
+% Shared layout, fonts, and personal information (also used by cv.tex)
+\input{cv/preamble.tex}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader
+
+\makecvfooter
+  {\today}
+  {Ethan N.\ W.\ Epperly ~~~·~~~ Publication List}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+%	CONTENT: the same generated publication list used in cv.tex
+%-------------------------------------------------------------------------------
+\input{cv/publications.tex}
+
+%-------------------------------------------------------------------------------
+\end{document}
