@@ -7,7 +7,6 @@ cvpubs.txt
 *.json
 *.DS_Store
 auto
-pubs.aux
-pubs.log
-pubs.out
-pubs.pdf
+publications.aux
+publications.log
+publications.out
