@@ -17,7 +17,6 @@ epperly_ethan_rename_keys.sh
 global.bib
 missfont.log
 readme/
-pubs.aux
-pubs.log
-pubs.out
-pubs.pdf
+publications.aux
+publications.log
+publications.out
