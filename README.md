@@ -15,7 +15,7 @@ This repository contains my CV (`cv.tex`) and it contains a BibTeX file for all 
 ## Selected Publications
 
 1. **E. N. W. Epperly**, D. Kressner, & Y. Nakatsukasa (2027). Randomized Algorithms in Numerical Linear Algebra for Scientific Computing. Acta Numerica, to appear. Invited survey paper. ([preprint](https://arxiv.org/abs/2610.38157))
-2. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](https://arxiv.org/abs/2606.15350). arXiv preprint. ([preprint](https://arxiv.org/abs/2606.15350))
+2. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](https://arxiv.org/abs/2606.15350). arXiv preprint. Submitted to Courant Journal of Pure and Applied Mathematics. ([preprint](https://arxiv.org/abs/2606.15350))
 3. Y. Chen, **E. N. Epperly**, J. A. Tropp, & R. J. Webber (2025). [Randomly Pivoted Cholesky: Practical Approximation of a Kernel Matrix with Few Entry Evaluations](https://doi.org/10.1002/cpa.22234). Communications on Pure and Applied Mathematics 78, 995–1041. ([preprint](https://arxiv.org/abs/2207.06503))
 4. **E. N. Epperly**, L. Lin, & Y. Nakatsukasa (2022). [A Theory of Quantum Subspace Diagonalization](https://doi.org/10.1137/21M145954X). SIAM Journal on Matrix Analysis and Applications 43, 1263–1290. ***SIAM student paper award, SIGEST award. To be republished in SIAM Review.*** ([preprint](https://arxiv.org/abs/2110.07492))
 
@@ -54,9 +54,9 @@ This repository contains my CV (`cv.tex`) and it contains a BibTeX file for all 
 
 ### Under review
 
-29. C. Chen, **E. N. W. Epperly**, M. W. Mahoney, R. A. Meyer, & J. Urschel (2026). [A New Angle on Matrix-Vector Complexity](https://arxiv.org/abs/2611.31955). arXiv preprint. ([preprint](https://arxiv.org/abs/2611.31955))
-30. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](https://arxiv.org/abs/2606.15350). arXiv preprint. ([preprint](https://arxiv.org/abs/2606.15350))
-31. **E. N. Epperly** & R. J. Webber (2026). [Sharp Analysis of Sketched Least Squares and Randomized Low-Rank Approximation](https://arxiv.org/abs/2605.19096). arXiv preprint. ([preprint](https://arxiv.org/abs/2605.19096))
+29. C. Chen, **E. N. W. Epperly**, M. W. Mahoney, R. A. Meyer, & J. Urschel (2026). [A New Angle on Matrix-Vector Complexity](https://arxiv.org/abs/2611.31955). arXiv preprint. Submitted to the Symposium on the Theory of Computing. ([preprint](https://arxiv.org/abs/2611.31955))
+30. C. Camaño, **E. N. Epperly**, R. A. Meyer, & J. A. Tropp (2026). [Linear Algebra at Exponential Scale via Tensor Network Dimension Reduction](https://arxiv.org/abs/2606.15350). arXiv preprint. Submitted to Courant Journal of Pure and Applied Mathematics. ([preprint](https://arxiv.org/abs/2606.15350))
+31. **E. N. Epperly** & R. J. Webber (2026). [Sharp Analysis of Sketched Least Squares and Randomized Low-Rank Approximation](https://arxiv.org/abs/2605.19096). arXiv preprint. Under revision at Mathematics of Computation. ([preprint](https://arxiv.org/abs/2605.19096))
 
 ### Reports and other
 
